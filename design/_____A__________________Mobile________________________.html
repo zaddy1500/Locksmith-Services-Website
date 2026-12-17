@@ -1,0 +1,330 @@
+<!DOCTYPE html><html lang="th"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ช่าง A กุญแจ — หน้าแรก (Mobile: โชว์ผลงาน &amp; บริการครบ)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="023e1f557fe53485===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#D4AF37',
+        'on-primary': '#1B1B1D',
+        'primary-hover': '#E9C349',
+        'primary-container': '#3C2F00',
+        'on-primary-container': '#FFE088',
+        'secondary': '#FFFFFF',
+        'on-secondary': '#121214',
+        'surface': '#121214',
+        'surface-lowest': '#0C0C0E',
+        'surface-container-low': '#18181B',
+        'surface-container': '#1F1F23',
+        'surface-container-high': '#2A2A2F',
+        'on-surface': '#FFFFFF',
+        'on-surface-variant': '#C8C6C8',
+        'outline': '#929092',
+        'outline-variant': '#303034',
+        'success': '#4ADE80',
+        'on-success': '#052E16',
+        'error': '#FF897D',
+        'on-error': '#410002',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '10px',
+        'lg': '12px',
+        'xl': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Prompt"', 'sans-serif'],
+        'headline': ['"Prompt"', 'sans-serif'],
+        'title': ['"Noto Sans Thai"', 'sans-serif'],
+        'body': ['"Noto Sans Thai"', 'sans-serif'],
+        'label': ['"Noto Sans Thai"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '500' }],
+        'mono-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+    html { scroll-behavior: smooth; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary">
+  <div class="min-h-screen flex flex-col pb-24">
+
+    <!-- Top Header -->
+    <header class="sticky top-0 z-40 bg-surface-lowest border-b border-outline-variant">
+      <div class="px-gutter-md h-16 flex items-center justify-between gap-gutter-sm">
+        <a href="#top" class="flex flex-col">
+          <span data-design-text-token="title-md" class="font-headline text-title-md text-on-surface leading-none">ช่าง A กุญแจ</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-primary mt-1">บริการหน้าร้าน &amp; นอกสถานที่ 24 ชม.</span>
+        </a>
+        <a href="tel:0891121713" class="inline-flex items-center gap-gutter-xs bg-primary text-on-primary px-3 py-2 rounded font-label text-label-sm shrink-0">
+          <span class="material-symbols-outlined text-body-lg" aria-hidden="true">call</span>
+          <span>089-112-1713</span>
+        </a>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1 flex flex-col">
+
+      <!-- Visual-First Hero -->
+      <section class="bg-surface-lowest border-b border-outline-variant px-gutter-md py-gutter-xl flex flex-col gap-gutter-lg">
+        <div class="rounded-xl overflow-hidden border border-outline-variant bg-surface-lowest">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBEeiqeNs-DYj9ARQXUykQehfjoXOmEzL0cXW6dLt3u92WOVCudHQ0Gsb1qJIIJTU3a36ei3e-MXmvNr3j33xcFQHliASdN2v1U3TokBB8YP07LDS8AI-dzq54BGnA75SVcScLM1wIcM8-6jJ3C5NED-Ep2pZqEQEegR4xOuEQj8O8LFgRsCDg0QW3HgmYeP2VZYGSin1ZbvBdOOnoNCWlAv0H0fPZpJJbkhx4Jqdan3odJiOAv7EkkfQ" alt="กุญแจรถยนต์สมาร์ทคีย์และหน้าร้าน ช่าง A กุญแจ" class="w-full h-auto block object-contain bg-surface-lowest" data-stitch-original-src="8a5a2663434414ed===../../uploads/791074838_1967477407798395_8307424746474-f9b2ee.jpg">
+          <div class="bg-surface-container border-t border-outline-variant px-gutter-md py-3 flex items-center justify-between gap-gutter-sm">
+            <div class="flex flex-col">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-primary">พื้นที่บริการ</span>
+              <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">เพชรบุรี – ประจวบคีรีขันธ์</span>
+            </div>
+            <span data-design-text-token="mono-md" class="font-mono text-mono-md bg-primary-container border border-primary/30 text-on-primary-container px-2.5 py-1 rounded tabular-nums">24 ชม.</span>
+          </div>
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg-mobile" class="font-display text-display-lg-mobile text-on-surface text-balance">
+            ทำกุญแจครบวงจร <span class="text-primary">ถึงหน้างานไว</span> โดยช่างมืออาชีพ
+          </h1>
+          <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+            รับทำกุญแจรถยนต์ รีโมท สมาร์ทคีย์ กุญแจบ้าน และเปิดตู้เซฟ พร้อมรถบริการเคลื่อนที่ถึงจุดเกิดเหตุ
+          </p>
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <a href="tel:0891121713" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="w-full inline-flex items-center justify-center gap-gutter-xs bg-primary text-on-primary hover:bg-primary-hover px-gutter-md py-3 rounded font-label transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">call</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">โทรเรียกช่าง 089-112-1713</span>
+          </a>
+          <a href="#services" class="w-full inline-flex items-center justify-center gap-gutter-xs bg-surface-container border border-outline-variant hover:border-primary text-on-surface px-gutter-md py-3 rounded font-label transition-colors duration-state-change">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">ดูรายการบริการทั้งหมด</span>
+            <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">expand_more</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- Dual Service Mode Showcase -->
+      <section class="px-gutter-md py-gutter-xl bg-surface border-b border-outline-variant flex flex-col gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-xs">
+          <h2 data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-on-surface">บริการหน้าร้าน &amp; นอกสถานที่</h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">เลือกใช้บริการได้ทั้งที่ร้านและเรียกช่างถึงหน้างาน</p>
+        </div>
+
+        <article class="bg-surface-container border border-outline-variant rounded-xl overflow-hidden flex flex-col">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDRnUau5HanStOYwVtddW38uiY9u6xBI0zFvu3elg5T7h8o_4Piwsmo4HcDpOeVBDi0ygPB0G8ivR7LQ6V2-Fmh23ZHGnJaKmKw8xZ6jzauSeFzNOOhTigvF07Pe1vgr0gUUkpEGTlQ_29TSTpi2BnDvwr46JpXw0TZQhJhZZf-0K8NlFEXTX6YdrIFqIEEk0vG8CAiIwqbGPX88nmTXn4a13SF_Z_0b8i0EwfnCx-Z8b6Sxx3lGwGX6z4" alt="บริการรถช่างกุญแจนอกสถานที่ 24 ชม." class="w-full h-auto block object-contain bg-surface-lowest" data-stitch-original-src="0a71df57bf43a4fd===../../uploads/743588872_1918102959402507_9044424169695-881f9d.jpg">
+          <div class="p-gutter-md flex flex-col gap-gutter-sm">
+            <div class="flex items-center justify-between">
+              <span data-design-text-token="label-sm" class="px-2.5 py-0.5 rounded-full bg-primary-container text-on-primary-container font-label text-label-sm">นอกสถานที่ 24 ชม.</span>
+              <span class="material-symbols-outlined text-title-lg text-primary" aria-hidden="true">airport_shuttle</span>
+            </div>
+            <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">รถบริการถึงสถานที่</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">ลืมกุญแจในรถ กุญแจหายหมด ทำดอกใหม่หน้างาน หรือเปิดประตูบ้าน–ตู้เซฟฉุกเฉิน</p>
+          </div>
+        </article>
+
+        <article class="bg-surface-container border border-outline-variant rounded-xl overflow-hidden flex flex-col">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrD64LMB4VB1QhlgvxCkV0vLSbSmiRQJ92NVapW1tGyDksw_0SptIHCCyJ6KEDPWRH0AK-a24anGkXoYlnavDQF2DrZEoa593DiMlvAn_03gWesyBHISli-XBgigRh39JBrvutwRjnKJKj8vUhyrJj6R3yaFK6g5O92eJAV1dyx_AqBc4eUT60bY7fqB6lSzZt8eVUoGGv2gXUn3chyLQzJBAp-esFx_Wy7BFXflNp8wQHvE1-k_8kWzLfg" alt="บริการหน้าร้าน ช่าง A กุญแจ" class="w-full h-auto block object-contain bg-surface-lowest" data-stitch-original-src="eb9ccb9ba0c4c000===../../uploads/773708440_4553674464914837_8036810205448-b4429c.jpg">
+          <div class="p-gutter-md flex flex-col gap-gutter-sm">
+            <div class="flex items-center justify-between">
+              <span data-design-text-token="label-sm" class="px-2.5 py-0.5 rounded-full bg-surface-container-high border border-outline-variant text-on-surface font-label text-label-sm">หน้าร้าน 08:30 – 20:00 น.</span>
+              <span class="material-symbols-outlined text-title-lg text-primary" aria-hidden="true">storefront</span>
+            </div>
+            <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">ปั๊มกุญแจสำรอง &amp; ซ่อมรีโมทที่ร้าน</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">ทำดอกกุญแจสำรองบ้าน คอนโด มอเตอร์ไซค์ เปลี่ยนถ่าน–กรอบรีโมท ก๊อปปี้คีย์การ์ด</p>
+          </div>
+        </article>
+      </section>
+
+      <!-- Full 6-Service Filterable Catalog -->
+      <section id="services" class="px-gutter-md py-gutter-xl bg-surface-lowest border-b border-outline-variant flex flex-col gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <h2 data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-on-surface">บริการทำกุญแจทุกประเภท</h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">ประเมินราคาก่อนเริ่มงานทุกครั้ง ไม่มีค่าใช้จ่ายแอบแฝง</p>
+        </div>
+
+        <div class="flex flex-wrap gap-gutter-xs" role="tablist" aria-label="หมวดหมู่บริการ">
+          <button type="button" data-filter="all" class="px-3 py-1.5 rounded-full font-label text-label-sm bg-primary text-on-primary transition-colors duration-state-change">ทั้งหมด</button>
+          <button type="button" data-filter="auto" class="px-3 py-1.5 rounded-full font-label text-label-sm bg-surface-container border border-outline-variant text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">รถยนต์ / สมาร์ทคีย์</button>
+          <button type="button" data-filter="home" class="px-3 py-1.5 rounded-full font-label text-label-sm bg-surface-container border border-outline-variant text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">บ้าน / ตู้เซฟ</button>
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <article data-category="auto" class="bg-surface-container border border-outline-variant rounded-lg p-gutter-md flex items-start gap-gutter-sm">
+            <span class="material-symbols-outlined text-title-lg text-primary shrink-0 mt-0.5" aria-hidden="true">key</span>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 data-design-text-token="title-md" class="font-headline text-title-md text-on-surface">สมาร์ทคีย์ &amp; กุญแจฝังชิพ</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">ทำดอกใหม่กรณีหายหมด หรือเพิ่มดอกสำรอง Push Start และ Immobilizer</p>
+            </div>
+          </article>
+
+          <article data-category="auto" class="bg-surface-container border border-outline-variant rounded-lg p-gutter-md flex items-start gap-gutter-sm">
+            <span class="material-symbols-outlined text-title-lg text-primary shrink-0 mt-0.5" aria-hidden="true">directions_car</span>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 data-design-text-token="title-md" class="font-headline text-title-md text-on-surface">เปิดรถยนต์ 24 ชม.</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">ลืมกุญแจไว้ในรถ ปลดล็อกด้วยเครื่องมือเฉพาะทาง ไม่ทำให้ขอบยางและสีรถเสียหาย</p>
+            </div>
+          </article>
+
+          <article data-category="home" class="bg-surface-container border border-outline-variant rounded-lg p-gutter-md flex items-start gap-gutter-sm">
+            <span class="material-symbols-outlined text-title-lg text-primary shrink-0 mt-0.5" aria-hidden="true">door_front</span>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 data-design-text-token="title-md" class="font-headline text-title-md text-on-surface">เปิดบ้าน คอนโด &amp; ลูกบิด</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">เปิดประตูห้องพัก ลูกบิด กุญแจเขาควาย บานกระจกอะลูมิเนียม พร้อมเปลี่ยนไส้กุญแจใหม่</p>
+            </div>
+          </article>
+
+          <article data-category="home" class="bg-surface-container border border-outline-variant rounded-lg p-gutter-md flex items-start gap-gutter-sm">
+            <span class="material-symbols-outlined text-title-lg text-primary shrink-0 mt-0.5" aria-hidden="true">vpn_key</span>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 data-design-text-token="title-md" class="font-headline text-title-md text-on-surface">ปั๊มกุญแจ &amp; คีย์การ์ดสำรอง</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">ทำดอกสำรองกุญแจบ้าน กุญแจระบบเจาะหลุม และก๊อปปี้คีย์การ์ดคอนโด</p>
+            </div>
+          </article>
+
+          <article data-category="home" class="bg-surface-container border border-outline-variant rounded-lg p-gutter-md flex items-start gap-gutter-sm">
+            <span class="material-symbols-outlined text-title-lg text-primary shrink-0 mt-0.5" aria-hidden="true">shield_lock</span>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 data-design-text-token="title-md" class="font-headline text-title-md text-on-surface">เปิดตู้เซฟ &amp; ตั้งรหัสใหม่</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">ลืมรหัสตู้เซฟ ระบบหมุนรหัส ระบบดิจิทัล หรือกุญแจเซฟหาย เปิดได้โดยไม่เจาะทำลายตู้</p>
+            </div>
+          </article>
+
+          <article data-category="home" class="bg-surface-container border border-outline-variant rounded-lg p-gutter-md flex items-start gap-gutter-sm">
+            <span class="material-symbols-outlined text-title-lg text-primary shrink-0 mt-0.5" aria-hidden="true">garage_home</span>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 data-design-text-token="title-md" class="font-headline text-title-md text-on-surface">รีโมทรั้วบ้าน</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">ก๊อปปี้รีโมทรั้วบ้าน ทำรีโมทชิ้นใหม่</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Contact Details -->
+      <section id="contact" class="px-gutter-md py-gutter-xl bg-surface flex flex-col gap-gutter-md">
+        <h2 data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-on-surface">รายละเอียดการติดต่อร้าน</h2>
+
+        <div class="bg-surface-container border border-outline-variant rounded-lg p-gutter-md flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-title-lg text-primary" aria-hidden="true">call</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">สายด่วน 24 ชม.</span>
+            </div>
+            <a href="tel:0891121713" data-design-text-token="mono-lg" class="font-mono text-mono-lg text-primary tabular-nums">089-112-1713</a>
+          </div>
+
+          <div class="border-t border-outline-variant pt-gutter-md flex items-start gap-gutter-sm">
+            <span class="material-symbols-outlined text-title-lg text-primary shrink-0" aria-hidden="true">chat</span>
+            <div class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="mono-md" class="font-mono text-mono-md text-primary tabular-nums">LINE : 0891121713</span>
+              <a href="https://www.facebook.com/adisorn.chaam/" target="_blank" rel="noopener noreferrer" data-design-text-token="body-md" class="inline-flex items-center gap-gutter-xs font-body text-body-md text-on-surface hover:text-primary underline underline-offset-4 transition-colors duration-state-change">Facebook : ช่าง A กุญแจ →</a>
+            </div>
+          </div>
+
+          <div class="border-t border-outline-variant pt-gutter-md flex items-start gap-gutter-sm">
+            <span class="material-symbols-outlined text-title-lg text-primary shrink-0" aria-hidden="true">location_on</span>
+            <div class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">เพชรบุรี – ประจวบคีรีขันธ์</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">อ.เมืองเพชรบุรี • ชะอำ • ท่ายาง • หัวหิน • ปราณบุรี • สามร้อยยอด</span>
+            </div>
+          </div>
+
+          <div class="border-t border-outline-variant pt-gutter-md flex items-start gap-gutter-sm">
+            <span class="material-symbols-outlined text-title-lg text-primary shrink-0" aria-hidden="true">schedule</span>
+            <div class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface">หน้าร้าน: 08:30 – 20:00 น.</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-primary">นอกสถานที่ฉุกเฉิน: ตลอด 24 ชั่วโมง</span>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Sticky Bottom Emergency Call Bar -->
+    <div class="fixed bottom-0 inset-x-0 z-50 bg-surface-lowest border-t border-outline-variant px-gutter-md py-3">
+      <a href="tel:0891121713" class="w-full inline-flex items-center justify-center gap-gutter-sm bg-primary text-on-primary hover:bg-primary-hover py-3 rounded font-label transition-colors duration-state-change">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">call</span>
+        <span data-design-text-token="label-lg" class="font-label text-label-lg">โทรเรียกช่างด่วน 089-112-1713</span>
+      </a>
+    </div>
+
+  </div>
+
+  <script>
+    (function () {
+      var filterBtns = document.querySelectorAll('[data-filter]');
+      var cards = document.querySelectorAll('[data-category]');
+
+      filterBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var target = btn.getAttribute('data-filter');
+          filterBtns.forEach(function (b) {
+            var active = b === btn;
+            b.classList.toggle('bg-primary', active);
+            b.classList.toggle('text-on-primary', active);
+            b.classList.toggle('bg-surface-container', !active);
+            b.classList.toggle('border', !active);
+            b.classList.toggle('border-outline-variant', !active);
+            b.classList.toggle('text-on-surface-variant', !active);
+          });
+          cards.forEach(function (card) {
+            var cat = card.getAttribute('data-category');
+            card.hidden = target !== 'all' && cat !== target;
+          });
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>

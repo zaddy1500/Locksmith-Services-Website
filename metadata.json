@@ -1,0 +1,6 @@
+{
+  "name": "ช่าง A กุญแจ",
+  "description": "ร้านทำกุญแจครบวงจรและบริการนอกสถานที่ 24 ชม. ครอบคลุมพื้นที่เพชรบุรี – ประจวบคีรีขันธ์",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
